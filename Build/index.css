@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* For custom scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
